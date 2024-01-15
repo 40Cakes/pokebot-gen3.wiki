@@ -21,7 +21,7 @@ Note: `brew` requires [Homebrew](https://brew.sh/) to be installed.
 ## Linux
 - [Python 3.12](https://www.python.org/downloads/source/) or `sudo apt install python3.12`
 - Install the following packages with `apt` or appropriate package manager: `sudo apt install python3-distutils python3-tk libmgba0.10 portaudio19-dev`
-- If `libmgba0.10` is not available on your distro, you can manually install the mGBA 0.10.x .deb package which includes libmgba0.10 from [here](https://mgba.io/downloads.html)
+- If `libmgba0.10` is not available on your distro, you can manually install the [mGBA 0.10.x .deb package](https://mgba.io/downloads.html) which includes `libmgba0.10`
 
 # Download the Bot
 ## Stable Releases
