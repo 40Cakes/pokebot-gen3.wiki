@@ -9,6 +9,7 @@
 - 💼 [Starters](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%92%BC-Starters)
 - 🎣 [Fishing](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%A3-Fishing)
 - 🚲 [Bunny Hop](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%9A%B2-Bunny-Hop)
+- 🎰 [Game Corner](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%B0-Game-Corner)
 - ♻ [Static Soft Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%E2%99%BB-Static-Soft-Resets)
 - 🎁 [Static Gift Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%81-Static-Gift-Resets)
 - 🏃🏼 [Static Run Away](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8F%83%F0%9F%8F%BC-Static-Run-Away-(Tower-Duo-&-Regi-Trio))
