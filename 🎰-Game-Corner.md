@@ -1,4 +1,6 @@
-Soft reset for a Pokémon purchased from the Game Corner. This mode will check the Pokémon summary menu for shininess by default.
+Soft reset for a Pokémon purchased from the [Celadon Game Corner](https://bulbapedia.bulbagarden.net/wiki/Celadon_Game_Corner). 
+
+This mode will check the Pokémon summary menu for shininess by default.
 
 Place the player **and save**, facing the source of the NPC who sells Pokémon.
 
@@ -15,11 +17,11 @@ If you do not have enough coins, the option will be disabled.
 
 |Pokémon | Cost |
 |:---------|:-------:|
-|Abra | 150 coins|
-|Clefairy | 500 coins |
-|Dratini | 2,800 coins|
-|Scyther | 5,500 coins|
-|Porygon | 9,999 coins|
+|[Abra](https://bulbapedia.bulbagarden.net/wiki/Abra_(Pok%C3%A9mon)) | 150 coins|
+|[Clefairy](https://bulbapedia.bulbagarden.net/wiki/Clefairy_(Pok%C3%A9mon)) | 500 coins |
+|[Dratini](https://bulbapedia.bulbagarden.net/wiki/Dratini_(Pok%C3%A9mon)) | 2,800 coins|
+|[Scyther](https://bulbapedia.bulbagarden.net/wiki/Scyther_(Pok%C3%A9mon)) | 5,500 coins|
+|[Porygon](https://bulbapedia.bulbagarden.net/wiki/Porygon_(Pok%C3%A9mon)) | 9,999 coins|
 
 ![296712433-e3e8008e-086b-416a-8f3e-7d3b93bc080d](https://github.com/40Cakes/pokebot-gen3/assets/22874875/c84fc570-f22c-4729-b82f-a55cfecdc2d7)
 
