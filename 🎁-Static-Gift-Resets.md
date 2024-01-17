@@ -18,7 +18,9 @@ Place the player **and save**, facing the source of the encounter (item or NPC).
 <summary>Fossils</summary>
 
 [Omanyte](https://bulbapedia.bulbagarden.net/wiki/Omanyte_(Pok%C3%A9mon)), [Kabuto](https://bulbapedia.bulbagarden.net/wiki/Kabuto_(Pok%C3%A9mon)), [Aerodactyl](https://bulbapedia.bulbagarden.net/wiki/Aerodactyl_(Pok%C3%A9mon)) : Place the player in front of the Scientist in the Eastern most room of [Cinnibar Lab](https://bulbapedia.bulbagarden.net/wiki/Cinnabar_Island#Cinnabar_Lab).     
+
 **Note: You must have already walked enough steps for the fossil to be reanimated and be ready for collection.**
+
 The scientist may be trapped on either of the two marked tiles, please stand facing these to activate the mode.
 
 ![image](https://github.com/40Cakes/pokebot-gen3/assets/22874875/3879cccb-1431-4774-add9-57c92c17a7d2)
@@ -43,7 +45,7 @@ The scientist may be trapped on either of the two marked tiles, please stand fac
 <details>
 <summary>Lapras</summary>
 
-[pkm](https://bulbapedia.bulbagarden.net/wiki/Lapras_(Pok%C3%A9mon)): Place the player in front of the NPC in [Silph Co.](https://bulbapedia.bulbagarden.net/wiki/Silph_Co.)
+[Lapras](https://bulbapedia.bulbagarden.net/wiki/Lapras_(Pok%C3%A9mon)): Place the player in front of the NPC in [Silph Co.](https://bulbapedia.bulbagarden.net/wiki/Silph_Co.)
 
 ![image](https://github.com/40Cakes/pokebot-gen3/assets/22874875/939295f0-1ff8-46c4-82a4-e8fddf33b71e)
 
