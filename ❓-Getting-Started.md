@@ -6,6 +6,12 @@
   - Debian 12
   - Pop!_OS 22.04 LTS
 
+| <img src="https://github.com/40Cakes/pokebot-gen3/assets/22874875/cca9a96d-52bd-4bf7-9381-6744cec36e99" alt="Image 1" width="100" height="100"> | <img src="https://github.com/40Cakes/pokebot-gen3/assets/22874875/d083a16f-8977-41c8-9944-7a266f12b593" alt="Image 2" width="100" height="100"> | <img src="https://github.com/40Cakes/pokebot-gen3/assets/22874875/5bf03d52-c66c-42b0-b9bd-68e6b3b0d7ac" alt="Image 3" width="100" height="100"> | <img src="https://github.com/40Cakes/pokebot-gen3/assets/22874875/aa0265be-5023-4534-963d-e5c2ccdf8492" alt="Image 4" width="100" height="100"> | <img src="https://github.com/40Cakes/pokebot-gen3/assets/22874875/bd316f64-5237-4af5-94a7-48199ced2d3a" alt="Image 5" width="100" height="100"> |
+| --- | --- | --- | --- | --- |
+
+
+
+
 # Requirements
 Warning! If you are not running the bot in a Python [venv](https://docs.python.org/3/library/venv.html), a prompt will appear, asking to install required Python packages and download + extract [libmgba](https://github.com/hanzi/libmgba-py). If you're using Python for any other projects, it is **highly recommended** to use a venv to isolate these packages from your base environment.
 
