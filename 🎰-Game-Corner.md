@@ -21,7 +21,7 @@ If you do not have enough coins, the option will be disabled.
 |Scyther | 5,500 coins|
 |Porygon | 9,999 coins|
 
-![image](https://github.com/40Cakes/pokebot-gen3/assets/22874875/5ba33222-e808-45a9-959a-2dcd1884618d)
+![296712433-e3e8008e-086b-416a-8f3e-7d3b93bc080d](https://github.com/40Cakes/pokebot-gen3/assets/22874875/c84fc570-f22c-4729-b82f-a55cfecdc2d7)
 
 # Game Support
 |          | 🔥 FireRed | 🌿 LeafGreen |
