@@ -15,13 +15,24 @@ A GUI will appear allowing you to choose which Pokémon you wish to purchase.
 
 If you do not have enough coins, the option will be disabled.
 
-|Pokémon | Cost |
-|:---------|:-------:|
-|[Abra](https://bulbapedia.bulbagarden.net/wiki/Abra_(Pok%C3%A9mon)) | 150 coins|
-|[Clefairy](https://bulbapedia.bulbagarden.net/wiki/Clefairy_(Pok%C3%A9mon)) | 500 coins |
-|[Dratini](https://bulbapedia.bulbagarden.net/wiki/Dratini_(Pok%C3%A9mon)) | 2,800 coins|
-|[Scyther](https://bulbapedia.bulbagarden.net/wiki/Scyther_(Pok%C3%A9mon)) | 5,500 coins|
-|[Porygon](https://bulbapedia.bulbagarden.net/wiki/Porygon_(Pok%C3%A9mon)) | 9,999 coins|
+<table>
+  <tr>
+    <th>Pokémon</th>
+    <td><a href="https://bulbapedia.bulbagarden.net/wiki/Abra_(Pok%C3%A9mon)">Abra</a></td>
+    <td><a href="https://bulbapedia.bulbagarden.net/wiki/Clefairy_(Pok%C3%A9mon)">Clefairy</a></td>
+    <td><a href="https://bulbapedia.bulbagarden.net/wiki/Dratini_(Pok%C3%A9mon)">Dratini</a></td>
+    <td><a href="https://bulbapedia.bulbagarden.net/wiki/Scyther_(Pok%C3%A9mon)">Scyther</a></td>
+    <td><a href="https://bulbapedia.bulbagarden.net/wiki/Porygon_(Pok%C3%A9mon)">Porygon</a></td>
+  </tr>
+  <tr>
+    <th>Cost</th>
+    <td>150 coins</td>
+    <td>500 coins</td>
+    <td>2,800 coins</td>
+    <td>5,500 coins</td>
+    <td>9,999 coins</td>
+  </tr>
+</table>
 
 ![296712433-e3e8008e-086b-416a-8f3e-7d3b93bc080d](https://github.com/40Cakes/pokebot-gen3/assets/22874875/c84fc570-f22c-4729-b82f-a55cfecdc2d7)
 
