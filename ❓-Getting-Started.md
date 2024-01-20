@@ -1,7 +1,7 @@
 # Supported Operating Systems
 
-| <img src="https://github.com/40Cakes/pokebot-gen3/assets/22874875/cca9a96d-52bd-4bf7-9381-6744cec36e99" alt="Image 1" width="100" height="100"> | <img src="https://github.com/40Cakes/pokebot-gen3/assets/22874875/d083a16f-8977-41c8-9944-7a266f12b593" alt="Image 2" width="100" height="100"> | <img src="https://github.com/40Cakes/pokebot-gen3/assets/22874875/5bf03d52-c66c-42b0-b9bd-68e6b3b0d7ac" alt="Image 3" width="100" height="100"> | <img src="https://github.com/40Cakes/pokebot-gen3/assets/22874875/aa0265be-5023-4534-963d-e5c2ccdf8492" alt="Image 4" width="100" height="100"> | <img src="https://github.com/40Cakes/pokebot-gen3/assets/22874875/bd316f64-5237-4af5-94a7-48199ced2d3a" alt="Image 5" width="100" height="100"> |
-| --- | --- | --- | --- | --- |
+| <img src="https://github.com/40Cakes/pokebot-gen3/assets/22874875/cca9a96d-52bd-4bf7-9381-6744cec36e99" alt="Windows" width="100" height="100"> | <img src="https://github.com/40Cakes/pokebot-gen3/assets/22874875/d083a16f-8977-41c8-9944-7a266f12b593" alt="MacOS" width="100" height="100"> | <img src="https://github.com/40Cakes/pokebot-gen3/assets/22874875/5bf03d52-c66c-42b0-b9bd-68e6b3b0d7ac" alt="Ubuntu" width="100" height="100"> | <img src="https://github.com/40Cakes/pokebot-gen3/assets/22874875/aa0265be-5023-4534-963d-e5c2ccdf8492" alt="Debian" width="100" height="100"> | <img src="https://github.com/40Cakes/pokebot-gen3/assets/22874875/bd316f64-5237-4af5-94a7-48199ced2d3a" alt="PopOS" width="100" height="100"> | <img src="https://github.com/40Cakes/pokebot-gen3/assets/22874875/b720b92c-0246-4941-ba21-155289cdfbd8" alt="Arch Linux" width="100" height="100"> |
+| --- | --- | --- | --- | --- | --- |
 
 - Windows
 - MacOS
