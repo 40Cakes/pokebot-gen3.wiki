@@ -71,7 +71,7 @@ The scientist may be trapped on either of the two marked tiles, please stand fac
 <details>
 <summary>Beldum</summary>
 
-[Beldum](https://bulbapedia.bulbagarden.net/wiki/Beldum_(Pok%C3%A9mon)): Place the player in front of Eevee's Pokéball in [Steven's House](https://bulbapedia.bulbagarden.net/wiki/Mossdeep_City#Steven.27s_house) after beating the Elite Four.
+[Beldum](https://bulbapedia.bulbagarden.net/wiki/Beldum_(Pok%C3%A9mon)): Place the player in front of Beldum's Pokéball in [Steven's House](https://bulbapedia.bulbagarden.net/wiki/Mossdeep_City#Steven.27s_house) after beating the Elite Four.
 
 ![image](https://github.com/40Cakes/pokebot-gen3/assets/22874875/ebb160b0-ba39-4148-8c61-d640e702ab06)
 
