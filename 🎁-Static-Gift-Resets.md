@@ -90,11 +90,11 @@ The scientist may be trapped on either of the two marked tiles, please stand fac
 |          | 🟥 Ruby | 🔷 Sapphire | 🟢 Emerald | 🔥 FireRed | 🌿 LeafGreen |
 |:---------|:-------:|:-----------:|:----------:|:----------:|:------------:|
 | English  |    🟨    |      🟨      |     ✅      |     ✅      |      ✅       |
-| Japanese |    🟨    |      🟨      |     🟨      |     🟨      |      🟨       |
-| German   |    🟨    |      🟨      |     🟨      |     🟨      |      🟨       |
-| Spanish  |    🟨    |      🟨      |     🟨      |     🟨      |      🟨       |
-| French   |    🟨    |      🟨      |     🟨      |     🟨      |      🟨       |
-| Italian  |    🟨    |      🟨      |     🟨      |     🟨      |      🟨       |
+| Japanese |    ❌    |      ❌      |     ❌      |     ❌      |      ❌       |
+| German   |    ❌    |      ❌      |     ❌      |     ❌      |      ❌       |
+| Spanish  |    ❌    |      ❌      |     ❌      |     ❌      |      ❌       |
+| French   |    ❌    |      ❌      |     ❌      |     ❌      |      ❌       |
+| Italian  |    ❌    |      ❌      |     ❌      |     ❌      |      ❌       |
 
 ✅ Supported (tested)
 
