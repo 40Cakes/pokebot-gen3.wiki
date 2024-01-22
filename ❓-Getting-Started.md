@@ -9,7 +9,7 @@
   - Ubuntu 23.04, 23.10
   - Debian 12
   - Pop!_OS 22.04 LTS
-
+  - Arch Linux
 # Requirements
 Warning! If you are not running the bot in a Python [venv](https://docs.python.org/3/library/venv.html), a prompt will appear, asking to install required Python packages and download + extract [libmgba](https://github.com/hanzi/libmgba-py). If you're using Python for any other projects, it is **highly recommended** to use a venv to isolate these packages from your base environment.
 
