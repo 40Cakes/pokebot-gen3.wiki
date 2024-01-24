@@ -12,6 +12,7 @@ Place the player **and save**, facing the source of the encounter (item or NPC).
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Beldum.png) 
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Anorith.png) 
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Lileep.png) 
+![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Magikarp.png) 
 
 # FireRed / LeafGreen
 <details>
@@ -48,6 +49,15 @@ The scientist may be trapped on either of the two marked tiles, please stand fac
 [Lapras](https://bulbapedia.bulbagarden.net/wiki/Lapras_(Pok%C3%A9mon)): Place the player in front of the NPC in [Silph Co.](https://bulbapedia.bulbagarden.net/wiki/Silph_Co.)
 
 ![image](https://github.com/40Cakes/pokebot-gen3/assets/22874875/939295f0-1ff8-46c4-82a4-e8fddf33b71e)
+
+</details>
+
+<details>
+<summary>Magikarp</summary>
+
+[Magikarp](https://bulbapedia.bulbagarden.net/wiki/Magikarp_(Pok%C3%A9mon)): Place the player in front of the NPC in [Route 4 Pokémon Center](https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_4), with ₽500 or more.
+
+![image](https://github.com/40Cakes/pokebot-gen3/assets/22874875/fde851e2-be0c-4dcc-a1b0-a177ebeec192)
 
 </details>
 
