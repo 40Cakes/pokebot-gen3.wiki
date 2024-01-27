@@ -2,6 +2,9 @@ This mode will hunt the [Tower duo Pokémon](https://bulbapedia.bulbagarden.net/
 
 After fleeing from the encounter and reloading the map, the Pokémon will respawn. This mode will use the runaway method as it is generally faster over the long term when compared to soft-resets due to not having to wait for a unique frame.
 
+**IMPORTANT NOTE:**
+You must set `pickup: false` in `battle.yml` to use this mode. See [⚔ Battling and Pickup](https://github.com/40Cakes/pokebot-gen3/wiki/%E2%9A%94-Battling-and-Pickup)
+
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Lugia.png) ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Ho-Oh.png)
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Regice.png)
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Regirock.png)
