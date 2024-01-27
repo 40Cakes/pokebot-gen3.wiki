@@ -2,6 +2,13 @@ Below is a table of the non-standard (spin, fishing) encounters in generation 3.
 
 Use `CTRL` + `F` to find the Pokémon you're trying to hunt, and then check the Wiki page for that method for further information.
 
+---
+# Useful Links
+- [Hoenn Encounter Map](https://simplyblgdev.github.io/pokemon/hoenn)
+- [Kanto Gen 3 Encounter Map](https://simplyblgdev.github.io/pokemon/kanto3)
+
+--- 
+# Encounter Table
 
 | Sprite | Pokémon | Method |
 | --- | --- | --- |
