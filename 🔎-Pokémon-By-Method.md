@@ -1,3 +1,8 @@
+Below is a table of the non-standard (spin, fishing) encounters in generation 3.
+
+Use `CTRL` + `F` to find the Pokémon you're trying to hunt, and then check the Wiki page for that method for further information.
+
+
 | Sprite | Pokémon | Method |
 | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Bulbasaur.png" width="50px" height="50px"> | Bulbasaur | [Starters](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%92%BC-Starters) |
