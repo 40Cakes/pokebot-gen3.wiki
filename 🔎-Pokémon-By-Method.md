@@ -1,388 +1,67 @@
 | Sprite | Pokémon | Method |
 | --- | --- | --- |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Bulbasaur.png) | Bulbasaur | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Ivysaur.png) | Ivysaur | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Venusaur.png) | Venusaur | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Charmander.png) | Charmander | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Charmeleon.png) | Charmeleon | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Charizard.png) | Charizard | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Squirtle.png) | Squirtle | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Wartortle.png) | Wartortle | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Blastoise.png) | Blastoise | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Caterpie.png) | Caterpie | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Metapod.png) | Metapod | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Butterfree.png) | Butterfree | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Weedle.png) | Weedle | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Kakuna.png) | Kakuna | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Beedrill.png) | Beedrill | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Pidgey.png) | Pidgey | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Pidgeotto.png) | Pidgeotto | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Pidgeot.png) | Pidgeot | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Rattata.png) | Rattata | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Raticate.png) | Raticate | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Spearow.png) | Spearow | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Fearow.png) | Fearow | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Ekans.png) | Ekans | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Arbok.png) | Arbok | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Pikachu.png) | Pikachu | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Raichu.png) | Raichu | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Sandshrew.png) | Sandshrew | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Sandslash.png) | Sandslash | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Nidoran_f.png) | Nidoran♀ | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Nidorina.png) | Nidorina | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Nidoqueen.png) | Nidoqueen | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Nidoran_m.png) | Nidoran♂ | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Nidorino.png) | Nidorino | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Nidoking.png) | Nidoking | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Clefairy.png) | Clefairy | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Clefable.png) | Clefable | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Vulpix.png) | Vulpix | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Ninetales.png) | Ninetales | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Jigglypuff.png) | Jigglypuff | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Wigglytuff.png) | Wigglytuff | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Zubat.png) | Zubat | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Golbat.png) | Golbat | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Oddish.png) | Oddish | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Gloom.png) | Gloom | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Vileplume.png) | Vileplume | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Paras.png) | Paras | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Parasect.png) | Parasect | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Venonat.png) | Venonat | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Venomoth.png) | Venomoth | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Diglett.png) | Diglett | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Dugtrio.png) | Dugtrio | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Meowth.png) | Meowth | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Persian.png) | Persian | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Psyduck.png) | Psyduck | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Golduck.png) | Golduck | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Mankey.png) | Mankey | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Primeape.png) | Primeape | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Growlithe.png) | Growlithe | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Arcanine.png) | Arcanine | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Poliwag.png) | Poliwag | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Poliwhirl.png) | Poliwhirl | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Poliwrath.png) | Poliwrath | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Abra.png) | Abra | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Kadabra.png) | Kadabra | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Alakazam.png) | Alakazam | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Machop.png) | Machop | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Machoke.png) | Machoke | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Machamp.png) | Machamp | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Bellsprout.png) | Bellsprout | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Weepinbell.png) | Weepinbell | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Victreebel.png) | Victreebel | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Tentacool.png) | Tentacool | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Tentacruel.png) | Tentacruel | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Geodude.png) | Geodude | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Graveler.png) | Graveler | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Golem.png) | Golem | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Ponyta.png) | Ponyta | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Rapidash.png) | Rapidash | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Slowpoke.png) | Slowpoke | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Slowbro.png) | Slowbro | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Magnemite.png) | Magnemite | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Magneton.png) | Magneton | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Farfetch'd.png) | Farfetch'd | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Doduo.png) | Doduo | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Dodrio.png) | Dodrio | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Seel.png) | Seel | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Dewgong.png) | Dewgong | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Grimer.png) | Grimer | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Muk.png) | Muk | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Shellder.png) | Shellder | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Cloyster.png) | Cloyster | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Gastly.png) | Gastly | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Haunter.png) | Haunter | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Gengar.png) | Gengar | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Onix.png) | Onix | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Drowzee.png) | Drowzee | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Hypno.png) | Hypno | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Krabby.png) | Krabby | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Kingler.png) | Kingler | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Voltorb.png) | Voltorb | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Electrode.png) | Electrode | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Exeggcute.png) | Exeggcute | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Exeggutor.png) | Exeggutor | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Cubone.png) | Cubone | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Marowak.png) | Marowak | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Hitmonlee.png) | Hitmonlee | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Hitmonchan.png) | Hitmonchan | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Lickitung.png) | Lickitung | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Koffing.png) | Koffing | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Weezing.png) | Weezing | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Rhyhorn.png) | Rhyhorn | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Rhydon.png) | Rhydon | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Chansey.png) | Chansey | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Tangela.png) | Tangela | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Kangaskhan.png) | Kangaskhan | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Horsea.png) | Horsea | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Seadra.png) | Seadra | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Goldeen.png) | Goldeen | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Seaking.png) | Seaking | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Staryu.png) | Staryu | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Starmie.png) | Starmie | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Mr. Mime.png) | Mr. Mime | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Scyther.png) | Scyther | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Jynx.png) | Jynx | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Electabuzz.png) | Electabuzz | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Magmar.png) | Magmar | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Pinsir.png) | Pinsir | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Tauros.png) | Tauros | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Magikarp.png) | Magikarp | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Gyarados.png) | Gyarados | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Lapras.png) | Lapras | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Ditto.png) | Ditto | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Eevee.png) | Eevee | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Vaporeon.png) | Vaporeon | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Jolteon.png) | Jolteon | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Flareon.png) | Flareon | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Porygon.png) | Porygon | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Omanyte.png) | Omanyte | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Omastar.png) | Omastar | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Kabuto.png) | Kabuto | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Kabutops.png) | Kabutops | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Aerodactyl.png) | Aerodactyl | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Snorlax.png) | Snorlax | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Articuno.png) | Articuno | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Zapdos.png) | Zapdos | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Moltres.png) | Moltres | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Dratini.png) | Dratini | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Dragonair.png) | Dragonair | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Dragonite.png) | Dragonite | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Mewtwo.png) | Mewtwo | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Mew.png) | Mew | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Chikorita.png) | Chikorita | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Bayleef.png) | Bayleef | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Meganium.png) | Meganium | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Cyndaquil.png) | Cyndaquil | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Quilava.png) | Quilava | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Typhlosion.png) | Typhlosion | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Totodile.png) | Totodile | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Croconaw.png) | Croconaw | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Feraligatr.png) | Feraligatr | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Sentret.png) | Sentret | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Furret.png) | Furret | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Hoothoot.png) | Hoothoot | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Noctowl.png) | Noctowl | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Ledyba.png) | Ledyba | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Ledian.png) | Ledian | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Spinarak.png) | Spinarak | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Ariados.png) | Ariados | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Crobat.png) | Crobat | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Chinchou.png) | Chinchou | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Lanturn.png) | Lanturn | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Pichu.png) | Pichu | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Cleffa.png) | Cleffa | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Igglybuff.png) | Igglybuff | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Togepi.png) | Togepi | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Togetic.png) | Togetic | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Natu.png) | Natu | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Xatu.png) | Xatu | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Mareep.png) | Mareep | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Flaaffy.png) | Flaaffy | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Ampharos.png) | Ampharos | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Bellossom.png) | Bellossom | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Marill.png) | Marill | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Azumarill.png) | Azumarill | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Sudowoodo.png) | Sudowoodo | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Politoed.png) | Politoed | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Hoppip.png) | Hoppip | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Skiploom.png) | Skiploom | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Jumpluff.png) | Jumpluff | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Aipom.png) | Aipom | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Sunkern.png) | Sunkern | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Sunflora.png) | Sunflora | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Yanma.png) | Yanma | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Wooper.png) | Wooper | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Quagsire.png) | Quagsire | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Espeon.png) | Espeon | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Umbreon.png) | Umbreon | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Murkrow.png) | Murkrow | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Slowking.png) | Slowking | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Misdreavus.png) | Misdreavus | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Unown.png) | Unown | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Wobbuffet.png) | Wobbuffet | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Girafarig.png) | Girafarig | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Pineco.png) | Pineco | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Forretress.png) | Forretress | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Dunsparce.png) | Dunsparce | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Gligar.png) | Gligar | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Steelix.png) | Steelix | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Snubbull.png) | Snubbull | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Granbull.png) | Granbull | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Qwilfish.png) | Qwilfish | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Scizor.png) | Scizor | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Shuckle.png) | Shuckle | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Heracross.png) | Heracross | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Sneasel.png) | Sneasel | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Teddiursa.png) | Teddiursa | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Ursaring.png) | Ursaring | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Slugma.png) | Slugma | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Magcargo.png) | Magcargo | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Swinub.png) | Swinub | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Piloswine.png) | Piloswine | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Corsola.png) | Corsola | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Remoraid.png) | Remoraid | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Octillery.png) | Octillery | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Delibird.png) | Delibird | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Mantine.png) | Mantine | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Skarmory.png) | Skarmory | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Houndour.png) | Houndour | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Houndoom.png) | Houndoom | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Kingdra.png) | Kingdra | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Phanpy.png) | Phanpy | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Donphan.png) | Donphan | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Porygon2.png) | Porygon2 | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Stantler.png) | Stantler | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Smeargle.png) | Smeargle | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Tyrogue.png) | Tyrogue | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Hitmontop.png) | Hitmontop | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Smoochum.png) | Smoochum | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Elekid.png) | Elekid | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Magby.png) | Magby | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Miltank.png) | Miltank | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Blissey.png) | Blissey | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Raikou.png) | Raikou | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Entei.png) | Entei | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Suicune.png) | Suicune | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Larvitar.png) | Larvitar | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Pupitar.png) | Pupitar | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Tyranitar.png) | Tyranitar | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Lugia.png) | Lugia | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Ho-Oh.png) | Ho-Oh | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Celebi.png) | Celebi | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Treecko.png) | Treecko | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Grovyle.png) | Grovyle | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Sceptile.png) | Sceptile | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Torchic.png) | Torchic | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Combusken.png) | Combusken | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Blaziken.png) | Blaziken | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Mudkip.png) | Mudkip | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Marshtomp.png) | Marshtomp | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Swampert.png) | Swampert | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Poochyena.png) | Poochyena | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Mightyena.png) | Mightyena | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Zigzagoon.png) | Zigzagoon | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Linoone.png) | Linoone | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Wurmple.png) | Wurmple | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Silcoon.png) | Silcoon | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Beautifly.png) | Beautifly | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Cascoon.png) | Cascoon | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Dustox.png) | Dustox | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Lotad.png) | Lotad | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Lombre.png) | Lombre | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Ludicolo.png) | Ludicolo | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Seedot.png) | Seedot | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Nuzleaf.png) | Nuzleaf | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Shiftry.png) | Shiftry | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Taillow.png) | Taillow | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Swellow.png) | Swellow | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Wingull.png) | Wingull | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Pelipper.png) | Pelipper | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Ralts.png) | Ralts | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Kirlia.png) | Kirlia | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Gardevoir.png) | Gardevoir | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Surskit.png) | Surskit | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Masquerain.png) | Masquerain | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Shroomish.png) | Shroomish | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Breloom.png) | Breloom | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Slakoth.png) | Slakoth | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Vigoroth.png) | Vigoroth | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Slaking.png) | Slaking | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Nincada.png) | Nincada | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Ninjask.png) | Ninjask | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Shedinja.png) | Shedinja | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Whismur.png) | Whismur | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Loudred.png) | Loudred | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Exploud.png) | Exploud | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Makuhita.png) | Makuhita | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Hariyama.png) | Hariyama | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Azurill.png) | Azurill | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Nosepass.png) | Nosepass | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Skitty.png) | Skitty | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Delcatty.png) | Delcatty | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Sableye.png) | Sableye | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Mawile.png) | Mawile | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Aron.png) | Aron | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Lairon.png) | Lairon | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Aggron.png) | Aggron | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Meditite.png) | Meditite | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Medicham.png) | Medicham | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Electrike.png) | Electrike | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Manectric.png) | Manectric | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Plusle.png) | Plusle | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Minun.png) | Minun | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Volbeat.png) | Volbeat | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Illumise.png) | Illumise | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Roselia.png) | Roselia | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Gulpin.png) | Gulpin | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Swalot.png) | Swalot | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Carvanha.png) | Carvanha | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Sharpedo.png) | Sharpedo | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Wailmer.png) | Wailmer | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Wailord.png) | Wailord | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Numel.png) | Numel | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Camerupt.png) | Camerupt | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Torkoal.png) | Torkoal | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Spoink.png) | Spoink | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Grumpig.png) | Grumpig | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Spinda.png) | Spinda | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Trapinch.png) | Trapinch | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Vibrava.png) | Vibrava | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Flygon.png) | Flygon | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Cacnea.png) | Cacnea | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Cacturne.png) | Cacturne | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Swablu.png) | Swablu | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Altaria.png) | Altaria | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Zangoose.png) | Zangoose | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Seviper.png) | Seviper | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Lunatone.png) | Lunatone | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Solrock.png) | Solrock | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Barboach.png) | Barboach | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Whiscash.png) | Whiscash | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Corphish.png) | Corphish | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Crawdaunt.png) | Crawdaunt | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Baltoy.png) | Baltoy | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Claydol.png) | Claydol | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Lileep.png) | Lileep | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Cradily.png) | Cradily | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Anorith.png) | Anorith | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Armaldo.png) | Armaldo | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Feebas.png) | Feebas | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Milotic.png) | Milotic | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Castform.png) | Castform | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Kecleon.png) | Kecleon | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Shuppet.png) | Shuppet | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Banette.png) | Banette | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Duskull.png) | Duskull | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Dusclops.png) | Dusclops | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Tropius.png) | Tropius | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Chimecho.png) | Chimecho | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Absol.png) | Absol | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Wynaut.png) | Wynaut | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Snorunt.png) | Snorunt | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Glalie.png) | Glalie | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Spheal.png) | Spheal | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Sealeo.png) | Sealeo | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Walrein.png) | Walrein | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Clamperl.png) | Clamperl | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Huntail.png) | Huntail | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Gorebyss.png) | Gorebyss | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Relicanth.png) | Relicanth | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Luvdisc.png) | Luvdisc | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Bagon.png) | Bagon | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Shelgon.png) | Shelgon | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Salamence.png) | Salamence | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Beldum.png) | Beldum | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Metang.png) | Metang | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Metagross.png) | Metagross | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Regirock.png) | Regirock | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Regice.png) | Regice | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Registeel.png) | Registeel | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Latias.png) | Latias | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Latios.png) | Latios | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Kyogre.png) | Kyogre | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Groudon.png) | Groudon | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Rayquaza.png) | Rayquaza | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Jirachi.png) | Jirachi | X |
-| ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Deoxys.png) | Deoxys | X |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Bulbasaur.png" width="50px" height="50px"> | Bulbasaur | [Starters](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%92%BC-Starters) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Charmander.png" width="50px" height="50px"> | Charmander | [Starters](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%92%BC-Starters) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Squirtle.png" width="50px" height="50px"> | Squirtle | [Starters](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%92%BC-Starters) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Clefairy.png" width="50px" height="50px"> | Clefairy | [Game Corner](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%B0-Game-Corner) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Abra.png" width="50px" height="50px"> | Abra | [Game Corner](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%B0-Game-Corner) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Farfetch'd.png" width="50px" height="50px"> | Farfetch'd | Trade, then Daycare (In Testing) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Hitmonlee.png" width="50px" height="50px"> | Hitmonlee | [Static Gift Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%81-Static-Gift-Resets) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Hitmonchan.png" width="50px" height="50px"> | Hitmonchan | [Static Gift Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%81-Static-Gift-Resets) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Lickitung.png" width="50px" height="50px"> | Lickitung | Trade, then Daycare (In Testing) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Mr. Mime.png" width="50px" height="50px"> | Mr. Mime | Trade, then Daycare (In Testing) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Scyther.png" width="50px" height="50px"> | Scyther | [Game Corner](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%B0-Game-Corner) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Jynx.png" width="50px" height="50px"> | Jynx | Trade, then Daycare (In Testing) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Magikarp.png" width="50px" height="50px"> | Magikarp | [Static Gift Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%81-Static-Gift-Resets) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Lapras.png" width="50px" height="50px"> | Lapras | [Static Gift Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%81-Static-Gift-Resets) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Eevee.png" width="50px" height="50px"> | Eevee | [Static Gift Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%81-Static-Gift-Resets) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Porygon.png" width="50px" height="50px"> | Porygon | [Game Corner](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%B0-Game-Corner) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Omanyte.png" width="50px" height="50px"> | Omanyte | [Static Gift Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%81-Static-Gift-Resets) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Kabuto.png" width="50px" height="50px"> | Kabuto | [Static Gift Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%81-Static-Gift-Resets) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Aerodactyl.png" width="50px" height="50px"> | Aerodactyl | [Static Gift Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%81-Static-Gift-Resets) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Snorlax.png" width="50px" height="50px"> | Snorlax | [Static Soft Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%E2%99%BB-Static-Soft-Resets) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Articuno.png" width="50px" height="50px"> | Articuno | [Static Soft Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%E2%99%BB-Static-Soft-Resets) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Zapdos.png" width="50px" height="50px"> | Zapdos | [Static Soft Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%E2%99%BB-Static-Soft-Resets) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Moltres.png" width="50px" height="50px"> | Moltres | [Static Soft Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%E2%99%BB-Static-Soft-Resets) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Dratini.png" width="50px" height="50px"> | Dratini | [Game Corner](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%B0-Game-Corner) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Mewtwo.png" width="50px" height="50px"> | Mewtwo | [Static Soft Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%E2%99%BB-Static-Soft-Resets) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Mew.png" width="50px" height="50px"> | Mew | [Static Soft Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%E2%99%BB-Static-Soft-Resets) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Chikorita.png" width="50px" height="50px"> | Chikorita | [Starters](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%92%BC-Starters) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Cyndaquil.png" width="50px" height="50px"> | Cyndaquil | [Starters](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%92%BC-Starters) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Totodile.png" width="50px" height="50px"> | Totodile | [Starters](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%92%BC-Starters) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Pichu.png" width="50px" height="50px"> | Pichu | Daycare Pikachu (In Testing) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Cleffa.png" width="50px" height="50px"> | Cleffa | Daycare Clefairy (In Testing) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Igglybuff.png" width="50px" height="50px"> | Igglybuff | Daycare Jigglypuff (In Testing) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Togepi.png" width="50px" height="50px"> | Togepi | Gift, then Daycare (In Testing) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Azumarill.png" width="50px" height="50px"> | Azumarill | Daycare Azurill (In Testing) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Sudowoodo.png" width="50px" height="50px"> | Sudowoodo | [Sudowoodo](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%A5%A6-Sudowoodo) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Shuckle.png" width="50px" height="50px"> | Shuckle | [Rock Smash](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%AA%A8-Rock-Smash) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Tyrogue.png" width="50px" height="50px"> | Tyrogue | Daycare Hitmons (In Testing) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Smoochum.png" width="50px" height="50px"> | Smoochum | Trade Jynx then Daycare (In Testing) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Elekid.png" width="50px" height="50px"> | Elekid | Electabuzz Daycare (In Testing) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Magby.png" width="50px" height="50px"> | Magby | Magmar Daycare (In Testing) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Raikou.png" width="50px" height="50px"> | Raikou | [Roamer Reset](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8F%83-Roamer-(Reset)) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Entei.png" width="50px" height="50px"> | Entei | [Roamer Reset](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8F%83-Roamer-(Reset)) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Suicune.png" width="50px" height="50px"> | Suicune | [Roamer Reset](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8F%83-Roamer-(Reset)) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Lugia.png" width="50px" height="50px"> | Lugia | [Static Run Away](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8F%83%F0%9F%8F%BC-Static-Run-Away-(Tower-Duo-&-Regi-Trio)) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Ho-Oh.png" width="50px" height="50px"> | Ho-Oh | [Static Run Away](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8F%83%F0%9F%8F%BC-Static-Run-Away-(Tower-Duo-&-Regi-Trio)) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Treecko.png" width="50px" height="50px"> | Treecko | [Starters](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%92%BC-Starters) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Torchic.png" width="50px" height="50px"> | Torchic | [Starters](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%92%BC-Starters) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Mudkip.png" width="50px" height="50px"> | Mudkip | [Starters](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%92%BC-Starters) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Nosepass.png" width="50px" height="50px"> | Nosepass | [Rock Smash](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%AA%A8-Rock-Smash) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Lileep.png" width="50px" height="50px"> | Lileep | [Static Gift Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%81-Static-Gift-Resets) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Anorith.png" width="50px" height="50px"> | Anorith | [Static Gift Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%81-Static-Gift-Resets) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Feebas.png" width="50px" height="50px"> | Feebas | For now - [Fishing](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%A3-Fishing), but a dedicated mode in future |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Castform.png" width="50px" height="50px"> | Castform | [Static Gift Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%81-Static-Gift-Resets) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Kecleon.png" width="50px" height="50px"> | Kecleon | Not Implemented Yet, 1% encounter on [Spin](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%94%84-Spin) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Wynaut.png" width="50px" height="50px"> | Wynaut | Static Gift Resets (Not Implemented Yet) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Beldum.png" width="50px" height="50px"> | Beldum | [Static Gift Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%81-Static-Gift-Resets) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Regirock.png" width="50px" height="50px"> | Regirock | [Static Run Away](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8F%83%F0%9F%8F%BC-Static-Run-Away-(Tower-Duo-&-Regi-Trio)) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Regice.png" width="50px" height="50px"> | Regice | [Static Run Away](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8F%83%F0%9F%8F%BC-Static-Run-Away-(Tower-Duo-&-Regi-Trio)) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Registeel.png" width="50px" height="50px"> | Registeel | [Static Run Away](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8F%83%F0%9F%8F%BC-Static-Run-Away-(Tower-Duo-&-Regi-Trio)) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Latias.png" width="50px" height="50px"> | Latias | [Roamer Reset](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8F%83-Roamer-(Reset)) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Latios.png" width="50px" height="50px"> | Latios | [Roamer Reset](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8F%83-Roamer-(Reset)) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Kyogre.png" width="50px" height="50px"> | Kyogre | [Ancient Legendaries](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%90%89-Ancient-Legendaries-(Kyogre,-Groudon,-Rayquaza)) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Groudon.png" width="50px" height="50px"> | Groudon | [Ancient Legendaries](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%90%89-Ancient-Legendaries-(Kyogre,-Groudon,-Rayquaza)) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Rayquaza.png" width="50px" height="50px"> | Rayquaza | [Ancient Legendaries](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%90%89-Ancient-Legendaries-(Kyogre,-Groudon,-Rayquaza)) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Deoxys.png" width="50px" height="50px"> | Deoxys | [Static Soft Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%E2%99%BB-Static-Soft-Resets) |
