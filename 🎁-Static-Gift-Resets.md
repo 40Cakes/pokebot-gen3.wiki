@@ -13,6 +13,7 @@ Place the player **and save**, facing the source of the encounter (item or NPC).
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Anorith.png) 
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Lileep.png) 
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Magikarp.png) 
+![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Wynaut.png) 
 
 # FireRed / LeafGreen
 <details>
@@ -93,6 +94,17 @@ The scientist may be trapped on either of the two marked tiles, please stand fac
 **Note: You must have already walked enough steps for the fossil to be reanimated and be ready for collection.**
 
 ![image](https://github.com/40Cakes/pokebot-gen3/assets/22874875/55e139fa-9f3f-4d4b-9b66-b719377e160c)
+
+</details>
+
+<details>
+<summary>Wynaut</summary>
+
+[Wynaut](https://bulbapedia.bulbagarden.net/wiki/Wynaut_(Pok%C3%A9mon)): Place the player in front of the old biddy in [Lavaridge Town](https://bulbapedia.bulbagarden.net/wiki/Lavaridge_Town).     
+Ensure you have [Mach Bike](https://bulbapedia.bulbagarden.net/wiki/Mach_Bike) registered to your `Select` button.    
+**Note: You will get a warning if you do not have a Pokémon with Flame Body or Magma Armor ability in your party.**
+
+![image](https://github.com/40Cakes/pokebot-gen3/assets/22874875/7fe759f5-f304-4869-9f14-71b3ba681706)
 
 </details>
 
