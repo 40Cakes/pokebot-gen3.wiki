@@ -7,6 +7,7 @@ The wiki is currently a work-in-progress, detailed information will be fleshed o
 - 🌍 [Supported Games and Languages](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8C%8D-Supported-Games-and-Languages)
 - ✨ [Stream FAQ](https://github.com/40Cakes/pokebot-gen3/wiki/%E2%9C%A8-Stream-FAQ)
 - 🔎 [Pokémon by Method](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%94%8E-Pok%C3%A9mon-By-Method)
+- 🆘 [Reporting an Issue](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%86%98-Reporting-an-Issue)
 
 # Bot Modes
 - 🔧 [Manual](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%94%A7-Manual)
