@@ -1,4 +1,4 @@
-Below is a table of the non-standard (spin, fishing) encounters in generation 3 with a link to the Wiki pages which give information on how to set up the bot mode.
+Below is a table of the non-standard (spin, fishing) encounters in Kanto, Johto and Hoenn with a link to the Wiki pages which give information on how to set up the bot mode.
 
 Use `CTRL` + `F` to find the Pokémon you're trying to hunt, and then check the Wiki page for that method for further information.
 
