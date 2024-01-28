@@ -26,7 +26,7 @@ On Emerald, this mode needs some preparation **before defeating the Elite Four f
    Move that Pokémon **to the front of your party**.
 3. Make your you have some **repels** in your inventory. The mode will soft reset when it runs out of repels, but that makes it less efficient.  
    To all but ensure you never run out of them, make sure to pack at least **40 Max Repels**, or **50 Super Repels**, or **100 Repels**, or a combination thereof.
-4. Go to the **Pokémon Net Center** on **One Island** and stand next to the scientist facing a big machine to the right.
+4. Go to the **Pokémon Net Center** on **One Island** and stand on the **left** side of the scientist who is facing a big machine to the right.
 5. Save the game.
 
 
