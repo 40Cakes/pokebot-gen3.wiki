@@ -78,5 +78,5 @@ Use `CTRL` + `F` to find the Pokémon you're trying to hunt, and then check the 
 | <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Rayquaza.png" width="50px" height="50px"> | Rayquaza | [Ancient Legendaries](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%90%89-Ancient-Legendaries-(Kyogre,-Groudon,-Rayquaza))* |
 | <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Deoxys.png" width="50px" height="50px"> | Deoxys | [Static Soft Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%E2%99%BB-Static-Soft-Resets) |
 
-> \* This is the best mode to use, though other modes may work this is what is recommended to use for the best encounter rates
-> \** This should be used for Professor Oak's Challenge, though there are better encounter rates later in the game. 
+> \* This is the best mode to use, though other modes may work this is what is recommended to use for the best encounter rates.     
+> \** This should be used for Professor Oak's Challenge, though there are better encounter rates later in the game.     
