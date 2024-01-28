@@ -66,7 +66,7 @@ Use `CTRL` + `F` to find the Pokémon you're trying to hunt, and then check the 
 | <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Feebas.png" width="50px" height="50px"> | Feebas | For now - [Fishing](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%A3-Fishing), but a dedicated mode in future |
 | <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Castform.png" width="50px" height="50px"> | Castform | [Static Gift Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%81-Static-Gift-Resets) |
 | <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Kecleon.png" width="50px" height="50px"> | Kecleon | Not Implemented Yet, 1% encounter on [Spin](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%94%84-Spin) |
-| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Wynaut.png" width="50px" height="50px"> | Wynaut | Static Gift Resets (Not Implemented Yet) |
+| <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Wynaut.png" width="50px" height="50px"> | Wynaut | [Static Gift Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%81-Static-Gift-Resets)** |
 | <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Beldum.png" width="50px" height="50px"> | Beldum | [Static Gift Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%81-Static-Gift-Resets) |
 | <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Regirock.png" width="50px" height="50px"> | Regirock | [Static Run Away](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8F%83%F0%9F%8F%BC-Static-Run-Away-(Tower-Duo-&-Regi-Trio))* |
 | <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Regice.png" width="50px" height="50px"> | Regice | [Static Run Away](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8F%83%F0%9F%8F%BC-Static-Run-Away-(Tower-Duo-&-Regi-Trio))* |
@@ -79,3 +79,4 @@ Use `CTRL` + `F` to find the Pokémon you're trying to hunt, and then check the 
 | <img src="https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/shiny/Deoxys.png" width="50px" height="50px"> | Deoxys | [Static Soft Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%E2%99%BB-Static-Soft-Resets) |
 
 > \* This is the best mode to use, though other modes may work this is what is recommended to use for the best encounter rates
+> \** This should be used for Professor Oak's Challenge, though there are better encounter rates later in the game. 
