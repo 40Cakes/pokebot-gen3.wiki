@@ -14,7 +14,7 @@ The wiki is currently a work-in-progress, detailed information will be fleshed o
 - 🔄 [Spin](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%94%84-Spin)
 - 💼 [Starters](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%92%BC-Starters)
 - 🎣 [Fishing](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%A3-Fishing)
-- 🚲 [Bunny Hop](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%9A%B2-Bunny-Hop)
+- 🚲 [Acro Bike Bunny Hop](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%9A%B2-Acro-Bike-Bunny-Hop)
 - 🎰 [Game Corner](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%B0-Game-Corner)
 - ♻ [Static Soft Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%E2%99%BB-Static-Soft-Resets)
 - 🎁 [Static Gift Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%81-Static-Gift-Resets)
