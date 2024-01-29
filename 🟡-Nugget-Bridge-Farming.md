@@ -18,5 +18,5 @@ The bot will repeatedly battle and white-out to the Rocket trainer, so any money
 ## Instructions
 Start the bot mode either outside Cerulean city Poké center, or on Nugget Bridge.
 Watch the money roll in.
-![image](https://github.com/40Cakes/pokebot-gen3/assets/22874875/f58f320f-73a0-4a9f-adda-be694a38365d)
-![untitled](https://github.com/40Cakes/pokebot-gen3/assets/22874875/39b66426-731f-4d7b-ba54-e80fc7da67fb)
+<img src="https://github.com/40Cakes/pokebot-gen3/assets/22874875/caad2d47-a08b-4832-aace-61550ff9711f" width="450px">
+<img src="https://github.com/40Cakes/pokebot-gen3/assets/22874875/39b66426-731f-4d7b-ba54-e80fc7da67fb" height="400px">
