@@ -19,6 +19,7 @@
 - 🐉 [Ancient Legendaries (Kyogre, Groudon, Rayquaza)](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%90%89-Ancient-Legendaries-(Kyogre,-Groudon,-Rayquaza))
 - 🏃 [Roamer (Reset)](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8F%83-Roamer-(Reset))
 - 🪨 [Rock Smash](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%AA%A8-Rock-Smash)
+- 🟡 [Nugget Bridge](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%9F%A1-Nugget-Bridge-Farming)
 
 # Configuration
 - 🛠 [Configuration Overview](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%9B%A0-Configuration-Overview)
