@@ -1,8 +1,14 @@
-This mode simply presses a random button every 5 frames, any GBA button can be pressed:
+⚠️ Warning: proceed with caution as anything is possible with this mode such as selling items or releasing your Pokémon from the PC!
 
-`["A", "B", "Select", "Start", "Right", "Left", "Up", "Down", "R", "L"]`
+This mode simply presses 1 random button every 5 frames, therefore this mode will not be able to soft-reset the currently running game. 
 
-⚠️ Warning: proceed with caution as anything is possible with this mode such as selling items or releasing Pokémon from the PC!
+Any of the following GBA buttons can be pressed:
+
+`A`, `B`, `Start`, `Right`, `Left`, `Up`, `Down`
+
+The following GBA buttons cannot be pressed:
+
+`Select`, `L`, `R`
 
 # Game Support
 |          | 🟥 Ruby | 🔷 Sapphire | 🟢 Emerald | 🔥 FireRed | 🌿 LeafGreen |
