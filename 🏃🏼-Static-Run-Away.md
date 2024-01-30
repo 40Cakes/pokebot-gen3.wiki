@@ -8,7 +8,7 @@ You must set `pickup: false` in `battle.yml` to use this mode. See [⚔ Battling
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Lugia.png) ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Ho-Oh.png)
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Regice.png)
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Regirock.png)
-![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Registeel.png)
+![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Registeel.png)![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Kyogre.png) ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Groudon.png) ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Rayquaza.png)![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Latias.png)![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Latios.png)
 
 
 # Emerald/FireRed/LeafGreen
@@ -56,6 +56,40 @@ You must set `pickup: false` in `battle.yml` to use this mode. See [⚔ Battling
 
 </details>
 
+<details>
+<summary>Kyogre</summary>
+
+[Kyogre](https://bulbapedia.bulbagarden.net/wiki/Kyogre_(Pok%C3%A9mon)): Place the player anywhere on the platform in [Marine Cave](https://bulbapedia.bulbagarden.net/wiki/Marine_Cave), in front of Kyogre
+
+![image](https://github.com/40Cakes/pokebot-gen3/assets/16377135/0b5a5c65-e9a9-491f-8f07-0d181933d197)
+</details>
+
+<details>
+<summary>Groudon</summary>
+
+[Groudon](https://bulbapedia.bulbagarden.net/wiki/Groudon_(Pok%C3%A9mon)): Place the player anywhere on the platform in [Terra Cave](https://bulbapedia.bulbagarden.net/wiki/Terra_Cave), in front of Groudon
+
+![image](https://github.com/40Cakes/pokebot-gen3/assets/16377135/8a001e3a-9889-4296-a582-b2fb6a6767ff)
+
+</details>
+
+<details>
+<summary>Rayquaza</summary>
+
+[Rayquaza](https://bulbapedia.bulbagarden.net/wiki/Rayquaza_(Pok%C3%A9mon)): Place the player at the top of [Sky Pillar](https://bulbapedia.bulbagarden.net/wiki/Sky_Pillar), facing Rayquaza
+
+![image](https://github.com/40Cakes/pokebot-gen3/assets/16377135/828e5f52-6421-4e51-ac65-17ec21178b7d)
+
+</details>
+
+<details>
+<summary>Lati@s</summary>
+
+[Latios](https://bulbapedia.bulbagarden.net/wiki/Latios_(Pok%C3%A9mon)) / [Latias](https://bulbapedia.bulbagarden.net/wiki/Latias_(Pok%C3%A9mon)) - After catching the roamer using [Roamer (Reset)](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8F%83-Roamer-(Reset)) mode, place the player in the encounter area on [Southern Island](https://bulbapedia.bulbagarden.net/wiki/Southern_Island)
+
+![image](https://github.com/40Cakes/pokebot-gen3/assets/22874875/c419b4ed-4568-4e48-bc28-cc041d6dbe72)
+
+</details>
 
 # Game Support
 |          | 🟢 Emerald | 🔥 FireRed | 🌿 LeafGreen |
