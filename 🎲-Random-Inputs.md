@@ -1,4 +1,4 @@
-This mode simply presses a random button every 5 frames, any GBA key can be pressed:
+This mode simply presses a random button every 5 frames, any GBA button can be pressed:
 
 `["A", "B", "Select", "Start", "Right", "Left", "Up", "Down", "R", "L"]`
 
