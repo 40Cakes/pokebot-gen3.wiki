@@ -11,7 +11,6 @@ You must set `pickup: false` in `battle.yml` to use this mode. See [⚔ Battling
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Registeel.png)![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Kyogre.png) ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Groudon.png) ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Rayquaza.png)![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Latias.png)![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Latios.png)
 
 
-# Emerald/FireRed/LeafGreen
 <details>
   <summary>Lugia</summary>
 
@@ -28,8 +27,6 @@ You must set `pickup: false` in `battle.yml` to use this mode. See [⚔ Battling
 ![image](https://github.com/40Cakes/pokebot-gen3/assets/16377135/fb9300c4-ab72-45eb-99d8-b28407c0f7c7)
 
 </details>
-
-# Emerald
 
 <details>
   <summary>Regice</summary>
