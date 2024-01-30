@@ -16,7 +16,6 @@
 - 🎁 [Static Gift Resets](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8E%81-Static-Gift-Resets)
 - 🏃🏼 [Static Run Away](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8F%83%F0%9F%8F%BC-Static-Run-Away)
 - 🥦 [Sudowoodo](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%A5%A6-Sudowoodo)
-- 🐉 [Ancient Legendaries (Kyogre, Groudon, Rayquaza)](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%90%89-Ancient-Legendaries-(Kyogre,-Groudon,-Rayquaza))
 - 🏃 [Roamer (Reset)](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8F%83-Roamer-(Reset))
 - 🪨 [Rock Smash](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%AA%A8-Rock-Smash)
 - 🟡 [Nugget Bridge](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%9F%A1-Nugget-Bridge-Farming)
