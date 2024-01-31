@@ -8,7 +8,13 @@ You must set `pickup: false` in `battle.yml` to use this mode. See [⚔ Battling
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Lugia.png) ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Ho-Oh.png)
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Regice.png)
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Regirock.png)
-![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Registeel.png)![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Kyogre.png) ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Groudon.png) ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Rayquaza.png)![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Latias.png)![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Latios.png)
+![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Registeel.png)
+![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Kyogre.png) 
+![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Groudon.png) 
+![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Rayquaza.png)
+![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Latias.png)
+![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Latios.png)
+![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Mew.png)
 
 
 <details>
@@ -85,6 +91,18 @@ You must set `pickup: false` in `battle.yml` to use this mode. See [⚔ Battling
 [Latios](https://bulbapedia.bulbagarden.net/wiki/Latios_(Pok%C3%A9mon)) / [Latias](https://bulbapedia.bulbagarden.net/wiki/Latias_(Pok%C3%A9mon)) - After catching the roamer using [Roamer (Reset)](https://github.com/40Cakes/pokebot-gen3/wiki/%F0%9F%8F%83-Roamer-(Reset)) mode, place the player in the encounter area on [Southern Island](https://bulbapedia.bulbagarden.net/wiki/Southern_Island)
 
 ![image](https://github.com/40Cakes/pokebot-gen3/assets/22874875/c419b4ed-4568-4e48-bc28-cc041d6dbe72)
+
+</details>
+
+<details>
+<summary>Mew</summary>
+
+[Mew](https://bulbapedia.bulbagarden.net/wiki/Mew_(Pok%C3%A9mon)) is found on [Faraway Island](https://bulbapedia.bulbagarden.net/wiki/Faraway_Island)
+
+Start the mode on the **left** tile outside the forest.
+
+![untitled](https://github.com/40Cakes/pokebot-gen3/assets/22874875/f479f44b-bdae-45ee-879a-8b5431deb485)
+
 
 </details>
 
