@@ -23,6 +23,16 @@ if pokemon.is_shiny and pokemon.species.name == "Wurmple":
         pass
 ```
 
+This example will let you pause on either a single Unown letter, or multiple Unown letters in one filter:
+
+```py
+if pokemon.species.name == "Unown" and pokemon.unown_letter == "A":
+    print("Unown A was Encountered")
+
+if pokemon.species.name == "Unown" and pokemon.unown_letter in ["A", "B", "C"]:
+    print("Unown A, B, or C were Encountered")
+```
+
 The following example will catch any Pokémon with all perfect IVs:
 ```py
 # Pokémon with perfect IVs
