@@ -14,6 +14,7 @@ Place the player **and save**, facing the source of the encounter (item or NPC).
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Lileep.png) 
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Magikarp.png) 
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Wynaut.png) 
+![](https://raw.githubusercontent.com/40Cakes/pokebot-gen3/main/sprites/pokemon/normal/Eevee.png) 
 
 # FireRed / LeafGreen
 <details>
