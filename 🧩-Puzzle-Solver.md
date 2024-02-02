@@ -42,6 +42,10 @@ Deoxys is the most simple. Just run the mode when you're on [Birth Island](https
 ![image](https://github.com/40Cakes/pokebot-gen3/assets/22874875/aff74f5e-a2e2-4cae-a70d-b2b751e3193e)
 
 </details>
+
+**Note**
+The Regi modes below assume you have already completed the initial part of the Regi Puzzle in the [Sealed Chamber](https://bulbapedia.bulbagarden.net/wiki/Sealed_Chamber), and have made your way to the Regi caves.
+
 <details>
 <summary>Regice</summary>
 
