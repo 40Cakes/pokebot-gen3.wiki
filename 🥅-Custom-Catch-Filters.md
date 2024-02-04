@@ -23,7 +23,7 @@ if pokemon.is_shiny and pokemon.species.name == "Wurmple":
         pass
 ```
 
-This example will let you pause on either a single Unown letter, or multiple Unown letters in one filter:
+This example will catch any shiny Unown letters, add the Unown letters you need to the list `["A", "B", "C"]`:
 
 ```py
 if pokemon.is_shiny and pokemon.species.name == "Unown" and pokemon.unown_letter in ["A", "B", "C"]:
