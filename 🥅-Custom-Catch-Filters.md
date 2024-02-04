@@ -37,4 +37,4 @@ if pokemon.ivs.sum() == (6 * 31):
     return "Pokémon with perfect IVs"
 ```
 
-- **Note**: you must restart the bot after editing this file for changes to take effect!
+- **Note**: for technical reasons, you **must** restart the bot after editing this file for changes to take effect! Reloading config with `Ctrl + C` will not work.
